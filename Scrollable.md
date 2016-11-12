@@ -1,0 +1,12 @@
+## Scrollable interface
+Scrollable is a simple interface that makes the page scroll to a selected jQuery object on a smooth way.
+```
+// Scroll to a header
+Function:	scrollHere()
+Description:	Scroll to a selected jQuery element
+Usage:		$("selector").scrollHere();
+
+Example:
+// Get an element to scroll to and scroll
+$("h1.important").scrollHere();
+```
